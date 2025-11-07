@@ -1,0 +1,25 @@
+# Audio Synthesizer - Requirements
+# Phase 1 (Fondations)
+
+# Core dependencies (Phase 1)
+numpy>=1.21.0
+scipy>=1.7.0
+
+# Phase 2 (Parser d'expressions)
+# sympy>=1.10
+
+# Phase 3 (GUI)
+# PyQt6>=6.0.0
+# matplotlib>=3.4.0
+
+# Phase 4 (EQ)
+# (Déjà couvert par scipy)
+
+# Phase 5 (Presets)
+# (Pas de dépendances supplémentaires)
+
+# Optional - Développement et tests
+# pytest>=6.0.0
+# black>=21.0
+# pylint>=2.0
+# flake8>=3.9.0

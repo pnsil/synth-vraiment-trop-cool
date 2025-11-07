@@ -1,0 +1,25 @@
+# Audio Synthesizer - Requirements
+# Mettre à jour avec : pip install -r requirements.txt
+
+# ===== PHASE 1 (Fondations) =====
+numpy>=1.21.0
+scipy>=1.7.0
+
+# ===== PHASE 2 (Parser d'expressions) =====
+sympy>=1.10
+
+# ===== PHASE 3 (Interface GUI) =====
+PyQt6>=6.0.0
+matplotlib>=3.4.0
+
+# ===== PHASE 4 (EQ + Traitement) =====
+# (Déjà couvert par scipy)
+
+# ===== PHASE 5 (Presets + Séries de Fourier) =====
+# (Pas de dépendances supplémentaires)
+
+# ===== OPTIONNEL - Développement et tests =====
+# pytest>=6.0.0
+# black>=21.0
+# pylint>=2.0
+# flake8>=3.9.0
